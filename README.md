@@ -9,7 +9,7 @@
 [![License: AGPL v3](https://badgen.net/badge/License/AGPLv3/blue)](./LICENSE)
 [![Commercial License](https://badgen.net/badge/Commercial/Available/purple)](./COMMERCIAL_LICENSE.md)
 [![Core: Rust](https://badgen.net/badge/Core/Rust/red)](https://rust-lang.org)
-[![Sponsor](https://badgen.net/badge/Sponsor/GitHub/black?icon=github)](https://github.com/FilippoSecchi)
+[![Sponsor](https://badgen.net/badge/Sponsor/GitHub/black?icon=github)](https://github.com/sponsors/FilippoSecchi)
 
 <a href="https://aetherial.online" target="_blank" rel="noopener noreferrer"><strong>Ætherial Ecosystem</strong></a>
 &nbsp;&middot;&nbsp;
